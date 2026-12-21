@@ -1,30 +1,39 @@
-# Hi, I'm Alexey! 👋
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=Alexey-Kapustin&amp;label=Profile+views&amp;color=087E98&amp;style=flat-square" alt="Profile views">
+</p>
 
-![Profile views](https://komarev.com/ghpvc/?username=Alexey-Kapustin&label=Profile+views&color=087E98&style=flat-square)
+<p>
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/mobile.svg">
+  <img src="./assets/banner.svg" width="100%" alt="Alexey Kapustin · Full-stack developer at Umbrella IT · 6 years in web development">
+</picture>
+</p>
 
-I'm a full-stack developer at **Umbrella IT** with **6 years of experience** building web applications.
+Hi, I’m **Alexey** 👋 &nbsp; I build web interfaces with **React** and **Next.js**. On the backend, I write services in **Go** and build APIs with **NestJS** and **Spring Boot**.
 
-I build web interfaces with **React** and **Next.js**. On the backend, I write services in **Go** and build APIs with **NestJS** and **Spring Boot**.
+<a href="https://t.me/AlexeyK8"><img src="./assets/telegram.svg" height="38" alt="Telegram"></a>&nbsp;
+<a href="mailto:alexey.octopus.2020@gmail.com"><img src="./assets/email.svg" height="38" alt="Email"></a>
 
-## About Me
+## Selected projects
 
-I like taking gadgets apart, figuring out how they work, and getting them running again. A good playlist and a few cookies make the whole process even better. 🍪
+<p align="center">
+  <a href="https://github.com/Alexey-Kapustin/context-notes"><img src="./assets/context-notes.svg" width="410" alt="Context Notes · Chrome extension for local notes linked to a page or site · TypeScript, Dexie, IndexedDB"></a>
+  <a href="https://github.com/Alexey-Kapustin/bank"><img src="./assets/bank.svg" width="410" alt="Bank · Separate services for accounts, cards and payments · Java, Docker, Kubernetes"></a>
+</p>
 
-## Tech Stack
+## Tech stack
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/Go-007D9C?style=flat-square&logo=go&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-171717?style=flat-square&logo=nextdotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-BB1642?style=flat-square&logo=nestjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-40752B?style=flat-square&logo=springboot&logoColor=white)
+<p>
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/stack-mobile.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Frontend — JavaScript, TypeScript, React, Next.js. Backend — Go, Java, NestJS, Spring Boot. Tools — Vite, Docker, Kubernetes, GitHub Actions.">
+</picture>
+</p>
 
-### Socials
-
-- [Telegram](https://t.me/AlexeyK8)
-- [Email](mailto:alexey.octopus.2020@gmail.com)
-
-## GitHub Activity · Last 31 Days
+## GitHub activity · Last 31 days
 
 ![Daily GitHub contributions over the last 31 days](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Alexey-Kapustin&days=31&bg_color=0D1724&color=CFDCE7&line=56D5EB&point=C2F6FB&area_color=137D95&area=true&hide_border=true&hide_title=true&radius=12&height=280)
+
+**Away from the keyboard** · I fix gadgets with a good playlist on and a few cookies nearby. 🍪
+
+<!-- Technology logos from https://github.com/devicons/devicon (MIT). Lettering in Plus Jakarta Sans (OFL). Licenses in assets/. -->
