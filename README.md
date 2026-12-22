@@ -19,6 +19,10 @@ Hi, I’m **Alexey** 👋 &nbsp; I build web interfaces with **React** and **Nex
 <p align="center">
   <a href="https://github.com/Alexey-Kapustin/context-notes"><img src="./assets/context-notes.svg" width="410" alt="Context Notes · Chrome extension for local notes linked to a page or site · TypeScript, Dexie, IndexedDB"></a>
   <a href="https://github.com/Alexey-Kapustin/bank"><img src="./assets/bank.svg" width="410" alt="Bank · Separate services for accounts, cards and payments · Java, Docker, Kubernetes"></a>
+  <a href="https://github.com/Alexey-Kapustin/stock_flow"><img src="./assets/stock-flow.svg" width="410" alt="StockFlow · Simulates orders, shipments and returns across warehouses · NestJS, PostgreSQL, Kafka"></a>
+  <a href="https://github.com/Alexey-Kapustin/weighing-client-downloads"><img src="./assets/weighing-client.svg" width="410" alt="Weigh Station (Весовой пост) · Truck weighing app installers for Windows, macOS and Android"></a>
+  <a href="https://github.com/Alexey-Kapustin/vpnctl"><img src="./assets/vpnctl.svg" width="410" alt="vpnctl · Command-line tool for setting up VPN services on Ubuntu Server · Go, Ubuntu, systemd"></a>
+  <a href="https://github.com/Alexey-Kapustin/sloth-gpt"><img src="./assets/sloth-gpt.svg" width="410" alt="Sloth GPT · AI chat interface with voice input and searchable chat history · React, TypeScript, Zustand"></a>
 </p>
 
 ## Tech stack
